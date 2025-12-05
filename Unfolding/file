@@ -1,0 +1,305 @@
+
+UnfoldingSystematic: "pileup"
+  Title: "pileup"
+  NuisanceParameter: "pileup"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: ABSMEAN # TWOSIDED # TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_Pileup_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_Pileup_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_Pileup_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_Pileup_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+UnfoldingSystematic: "photonSF_effIso"
+  Title: "photonSF_effIso"
+  NuisanceParameter: "photonSF_effIso"
+  Type: HISTO
+  Samples: "SignalSample"
+#  Symmetrisation:  ABSMEAN #TWOSIDED # TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_photonSF_effIso_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_photonSF_effIso_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_photonSF_effIso_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_photonSF_effIso_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+
+UnfoldingSystematic: "photonSF_ID"
+  Title: "photonSF_ID"
+  NuisanceParameter: "photonSF_ID"
+  Type: HISTO
+  Samples: "SignalSample"
+#  Symmetrisation: ABSMEAN #TWOSIDED # TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_photonSF_ID_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_photonSF_ID_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_photonSF_ID_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_photonSF_ID_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+UnfoldingSystematic: "leptonSF_EL_SF_Reco"
+  Title: "leptonSF_EL_SF_Reco"
+  NuisanceParameter: "leptonSF_EL_SF_Reco"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Reco_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Reco_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Reco_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Reco_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+UnfoldingSystematic: "leptonSF_EL_SF_ID"
+  Title: "leptonSF_EL_SF_ID"
+  NuisanceParameter: "leptonSF_EL_SF_ID"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_ID_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_ID_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_ID_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_ID_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+
+
+
+UnfoldingSystematic: "leptonSF_EL_SF_Trigger"
+  Title: "leptonSF_EL_SF_Trigger"
+  NuisanceParameter: "leptonSF_EL_SF_Trigger"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Trigger_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Trigger_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Trigger_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Trigger_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+UnfoldingSystematic: "leptonSF_EL_SF_Isol"
+  Title: "leptonSF_EL_SF_Isol"
+  NuisanceParameter: "leptonSF_EL_SF_Isol"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Isol_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Isol_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Isol_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_EL_SF_Isol_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+UnfoldingSystematic: "jvt"
+  Title: "jvt"
+  NuisanceParameter: "jvt"
+  Type: HISTO
+  Samples: "SignalSample"
+#  Symmetrisation: ABSMEAN # TWOSIDED # TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_jvt_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_jvt_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_jvt_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_jvt_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+UnfoldingSystematic: "leptonSF_MU_SF_ID_STAT"
+  Title: "leptonSF_MU_SF_ID_STAT"
+  NuisanceParameter: "leptonSF_MU_SF_ID_STAT"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_ID_STAT_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_ID_STAT_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_ID_STAT_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_ID_STAT_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+UnfoldingSystematic: "leptonSF_MU_SF_ID_SYST"
+  Title: "leptonSF_MU_SF_ID_SYST"
+  NuisanceParameter: "leptonSF_MU_SF_ID_SYST"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_ID_SYST_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_ID_SYST_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_ID_SYST_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_ID_SYST_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+
+
+
+UnfoldingSystematic: "leptonSF_MU_SF_Isol_STAT"
+  Title: "leptonSF_MU_SF_Isol_STAT"
+  NuisanceParameter: "leptonSF_MU_SF_Isol_STAT"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Isol_STAT_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Isol_STAT_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Isol_STAT_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Isol_STAT_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+
+UnfoldingSystematic: "leptonSF_MU_SF_Isol_SYST"
+  Title: "leptonSF_MU_SF_Isol_SYST"
+  NuisanceParameter: "leptonSF_MU_SF_Isol_SYST"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Isol_SYST_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Isol_SYST_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Isol_SYST_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Isol_SYST_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+UnfoldingSystematic: "leptonSF_MU_SF_TTVA_STAT"
+  Title: "leptonSF_MU_SF_TTVA_STAT"
+  NuisanceParameter: "leptonSF_MU_SF_TTVA_STAT"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_TTVA_STAT_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_TTVA_STAT_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_TTVA_STAT_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_TTVA_STAT_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+
+UnfoldingSystematic: "leptonSF_MU_SF_TTVA_SYST"
+  Title: "leptonSF_MU_SF_TTVA_SYST"
+  NuisanceParameter: "leptonSF_MU_SF_TTVA_SYST"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_TTVA_SYST_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_TTVA_SYST_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_TTVA_SYST_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_TTVA_SYST_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+
+UnfoldingSystematic: "leptonSF_MU_SF_Trigger_STAT"
+  Title: "leptonSF_MU_SF_Trigger_STAT"
+  NuisanceParameter: "leptonSF_MU_SF_Trigger_STAT"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Trigger_STAT_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Trigger_STAT_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Trigger_STAT_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Trigger_STAT_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+
+
+UnfoldingSystematic: "leptonSF_MU_SF_Trigger_SYST"
+  Title: "leptonSF_MU_SF_Trigger_SYST"
+  NuisanceParameter: "leptonSF_MU_SF_Trigger_SYST"
+  Type: HISTO
+  Samples: "SignalSample"
+  Symmetrisation: TWOSIDED
+  SelectionEffPathUp: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffPathDown: /afs/cern.ch/work/b/bbatool/private/nwork/Unfolding_eff/Unfolding
+  SelectionEffFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Trigger_SYST_UPdR_lep_ph
+  SelectionEffFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Trigger_SYST_DOWNdR_lep_ph
+  SelectionEffNameUp: efficiency
+  SelectionEffNameDown: efficiency
+  MigrationFileUp: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Trigger_SYST_UPdR_lep_ph
+  MigrationFileDown: Results_Step5_NLO_prod_ver11_ljets_leptonSF_MU_SF_Trigger_SYST_DOWNdR_lep_ph
+  MigrationNameDown: mig_matr
+  MigrationNameUp: mig_matr
+  Category: experimental
+
+
+
+
+
